@@ -1,0 +1,56 @@
+body {
+  background: linear-gradient(to bottom, #111, #333);
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin: 20px;
+}
+
+.drum-set {
+  position: relative;
+  width: 800px;
+  height: 600px;
+  margin: 0 auto;
+  background: radial-gradient(circle at center, #222 50%, #111 100%);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.8);
+}
+
+.drum-container {
+  position: absolute;
+  text-align: center;
+}
+
+.drum {
+  width: 150px;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.drum:active {
+  transform: scale(0.9);
+}
+
+.key {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 28px;
+  font-weight: bold;
+  color: yellow;
+  text-shadow: 0 0 10px black;
+  pointer-events: none;
+}
+
+
+.crash { top: 20px; left: 50%; transform: translateX(-50%); }
+.snare { top: 250px; left: 50%; transform: translateX(-50%); }
+.tom1 { top: 120px; left: 30%; }
+.tom2 { top: 120px; left: 55%; }
+.tom3 { top: 220px; left: 15%; }
+.tom4 { top: 220px; right: 15%; }
+.kick { bottom: 40px; left: 50%; transform: translateX(-50%); width: 200px; }
